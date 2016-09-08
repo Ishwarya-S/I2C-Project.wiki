@@ -1,0 +1,3 @@
+Welcome to the I2C-Project wiki!
+Hi all!
+  I have created my i2c project using arduino uno and 2 arduino nano boards. First in arduino i have connected a button and in one arduino nano i have connected one led and also one button to interface with another arduino. If i press the button which is connected in  arduino uno, then the LED will On in 1st arduino nano. And if i press the button in 1st arduino nano, the LED will On in 2nd arduino nano.And we have to short the A4 and A5 with each other commonly for all the boards. and also we have to connect in common ground in all the boards.Then give the connections for buttons and LEDs. Finally upload it to the boards and obtain the results.  
